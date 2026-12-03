@@ -25,7 +25,7 @@ System.register([], function (e) {
         startLabel: "Első oldalsó címke (nem kötelező)",
         endLabel: "Második oldalsó címke (nem kötelező)",
         labelsHint: "Hagyja üresen a címkéket a bal / jobb vagy a felső / alsó listában automatikusan.",
-        availableSection: "Rendelkezésre álló rétegek",
+        availableSection: "A rendelkezésre álló rétegek",
         availabilityHint: "Válassza ki, mely térkép rétegek felhasználók összehasonlítani. A térkép által rejtett rétegek listája beállítások itt maradnak elrejtve.",
         defaultSection: "Alapértelmezett választás (nem kötelező)",
         defaultsHint: "Válassza ki a kiindulási rétegeket mindkét oldalon. Az összehasonlítás addig marad le, amíg a felhasználó kiválasztja az összehasonlítást.",

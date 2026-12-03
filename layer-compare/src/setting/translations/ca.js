@@ -25,7 +25,7 @@ System.register([], function (e) {
         startLabel: "Etiqueta del primer costat (opcional)",
         endLabel: "Etiqueta de segon costat (opcional)",
         labelsHint: "Deixa les etiquetes buides a usar a l' esquerra / dreta o a dalt / inferior a la llista de capes automàticament.",
-        availableSection: "Capes disponibles",
+        availableSection: "capes disponibles",
         availabilityHint: "Escolliu quin mapa poden comparar els usuaris. Les capes ocultes per l' arranjament de la llista de la capa del mapa es queden ocultes aquí.",
         defaultSection: "Selecció per omissió (opcional)",
         defaultsHint: "Escolliu qualsevol capa que comenci per cada costat. La comparació continua fins que l' usuari selecciona la comparació inicial.",

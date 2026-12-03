@@ -20,7 +20,7 @@ System.register([], function (e) {
         direction: "Σύγκριση κατεύθυνσης",
         dividerPosition: "Θέση μεριδιού",
         sliderLabel: "Ρυθμίστε τη θέση του διαχωριστικού: {position} %",
-        layers: "Θεματικά επίπεδα",
+        layers: "Θεμ. επίπ",
         layerSelections: "Επιλέξτε στρώματα για κάθε πλευρά σύγκρισης",
         sideLayer: "{layer}: εμφάνιση {side}",
         includeLayer: "Συμπερίληψη {layer} σε σύγκριση στρώματος",

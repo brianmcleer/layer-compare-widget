@@ -25,7 +25,7 @@ System.register([], function (e) {
         startLabel: "最初の側面のラベル(任意)",
         endLabel: "第2側面のラベル(任意)",
         labelsHint: "ラベルを空にしてレイヤーリストの左/右/上/下を自動で使用してください。",
-        availableSection: "使用可能なレイヤー",
+        availableSection: "利用可能なレイヤー",
         availabilityHint: "どのマップ層のユーザーが比較できるかを選択します。 地図レイヤーリストの設定で隠されているレイヤーはここに隠されています。",
         defaultSection: "デフォルト選択(オプション)",
         defaultsHint: "各側面の開始層を選んで下さい。 比較は、ユーザーがStartの比較を選択するまでオフにとどまります。",

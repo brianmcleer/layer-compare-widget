@@ -2853,7 +2853,7 @@
           }
         },
         "el": {
-          "file": "77e2ecb128c1",
+          "file": "1a7ccbfb03ef",
           "counts": {
             "esri": 16,
             "esri-check": 2,
@@ -6010,8 +6010,8 @@
         "id": {
           "file": "1f2144bdba68",
           "counts": {
-            "esri": 16,
-            "esri-check": 2,
+            "esri": 17,
+            "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
@@ -6403,7 +6403,7 @@
           }
         },
         "it": {
-          "file": "d21e01c2f6f2",
+          "file": "6549065d7d0b",
           "counts": {
             "esri": 15,
             "esri-check": 3,
@@ -11145,8 +11145,8 @@
         "sk": {
           "file": "741e20a30a83",
           "counts": {
-            "esri": 16,
-            "esri-check": 2,
+            "esri": 17,
+            "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
@@ -11540,8 +11540,8 @@
         "sl": {
           "file": "22caa61e1388",
           "counts": {
-            "esri": 16,
-            "esri-check": 2,
+            "esri": 17,
+            "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
@@ -15519,12 +15519,12 @@
         "ar": {
           "file": "d3d9d784efe3",
           "counts": {
-            "esri": 4,
+            "esri": 3,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 27,
+            "machine": 28,
             "stale": 0,
             "missing": 0
           },
@@ -15624,6 +15624,11 @@
               "src": "machine",
               "h": "14a7b2e1b2c8"
             },
+            "availableSection": {
+              "t": "الطبقات المتاحة",
+              "src": "machine",
+              "h": "1eeb9c043d91"
+            },
             "availabilityHint": {
               "t": "اختر ما يمكن لمستخدمي طبقات الخرائط أن يقارنوه لايرز مخبأة من قبل مواضع قائمة الخرائط تبقى مخبأة هنا",
               "src": "machine",
@@ -15669,12 +15674,12 @@
         "bg": {
           "file": "4cbb3375b6bf",
           "counts": {
-            "esri": 4,
+            "esri": 3,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 27,
+            "machine": 28,
             "stale": 0,
             "missing": 0
           },
@@ -15774,6 +15779,11 @@
               "src": "machine",
               "h": "14a7b2e1b2c8"
             },
+            "availableSection": {
+              "t": "Налични слоеве",
+              "src": "machine",
+              "h": "1eeb9c043d91"
+            },
             "availabilityHint": {
               "t": "Изберете кои карти слоеве потребителите могат да сравнят. Слоеве скрити от настройките на листа от карти остават скрити тук.",
               "src": "machine",
@@ -15819,12 +15829,12 @@
         "bs": {
           "file": "10a242021a53",
           "counts": {
-            "esri": 4,
+            "esri": 3,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 27,
+            "machine": 28,
             "stale": 0,
             "missing": 0
           },
@@ -15924,6 +15934,11 @@
               "src": "machine",
               "h": "14a7b2e1b2c8"
             },
+            "availableSection": {
+              "t": "Dostupni slojevi",
+              "src": "machine",
+              "h": "1eeb9c043d91"
+            },
             "availabilityHint": {
               "t": "Izaberite koji se slojevi mape mogu porediti. Slojevi skriveni postavkama liste slojeva mape ostaju ovdje skriveni.",
               "src": "machine",
@@ -15967,14 +15982,14 @@
           }
         },
         "ca": {
-          "file": "cd24602a7709",
+          "file": "9d45c08cb86f",
           "counts": {
-            "esri": 4,
+            "esri": 3,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 27,
+            "machine": 28,
             "stale": 0,
             "missing": 0
           },
@@ -16074,6 +16089,11 @@
               "src": "machine",
               "h": "14a7b2e1b2c8"
             },
+            "availableSection": {
+              "t": "capes disponibles",
+              "src": "machine",
+              "h": "1eeb9c043d91"
+            },
             "availabilityHint": {
               "t": "Escolliu quin mapa poden comparar els usuaris. Les capes ocultes per l' arranjament de la llista de la capa del mapa es queden ocultes aquí.",
               "src": "machine",
@@ -16119,12 +16139,12 @@
         "cs": {
           "file": "9ae35f3c1126",
           "counts": {
-            "esri": 4,
+            "esri": 3,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 27,
+            "machine": 28,
             "stale": 0,
             "missing": 0
           },
@@ -16224,6 +16244,11 @@
               "src": "machine",
               "h": "14a7b2e1b2c8"
             },
+            "availableSection": {
+              "t": "Dostupné vrstvy",
+              "src": "machine",
+              "h": "1eeb9c043d91"
+            },
             "availabilityHint": {
               "t": "Vyberte si, které vrstvy mapy mohou uživatelé porovnat. Vrstvy ukryté u map a nastavení seznamu zůstávají skryty zde.",
               "src": "machine",
@@ -16269,12 +16294,12 @@
         "da": {
           "file": "1573a82bf65a",
           "counts": {
-            "esri": 4,
+            "esri": 3,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 27,
+            "machine": 28,
             "stale": 0,
             "missing": 0
           },
@@ -16374,6 +16399,11 @@
               "src": "machine",
               "h": "14a7b2e1b2c8"
             },
+            "availableSection": {
+              "t": "Tilgængelige lag",
+              "src": "machine",
+              "h": "1eeb9c043d91"
+            },
             "availabilityHint": {
               "t": "Vælg hvilke kortlag brugerne kan sammenligne. Lag skjult af kortets layerlisteindstillinger forblive skjult her.",
               "src": "machine",
@@ -16417,14 +16447,14 @@
           }
         },
         "de": {
-          "file": "ed0d2b114d44",
+          "file": "77c8a7d38d57",
           "counts": {
-            "esri": 4,
+            "esri": 3,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 27,
+            "machine": 28,
             "stale": 0,
             "missing": 0
           },
@@ -16524,6 +16554,11 @@
               "src": "machine",
               "h": "14a7b2e1b2c8"
             },
+            "availableSection": {
+              "t": "Verfügbare Schichten",
+              "src": "machine",
+              "h": "1eeb9c043d91"
+            },
             "availabilityHint": {
               "t": "Wählen Sie aus, welche Kartenebenen Benutzer vergleichen können. Layers, die durch die Karten-Layerlisten-Einstellungen verborgen sind, bleiben hier verborgen.",
               "src": "machine",
@@ -16567,14 +16602,14 @@
           }
         },
         "el": {
-          "file": "c64178ec2ef2",
+          "file": "fd9c47c1ffe0",
           "counts": {
-            "esri": 3,
+            "esri": 2,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 27,
+            "machine": 28,
             "stale": 0,
             "missing": 0
           },
@@ -16674,6 +16709,11 @@
               "src": "machine",
               "h": "14a7b2e1b2c8"
             },
+            "availableSection": {
+              "t": "Διαθέσιμα στρώματα",
+              "src": "machine",
+              "h": "1eeb9c043d91"
+            },
             "availabilityHint": {
               "t": "Επιλέξτε ποια επίπεδα χάρτη μπορούν να συγκρίνουν οι χρήστες. Τα στρώματα που κρύβονται από τις ρυθμίσεις layer-list χάρτη παραμένουν κρυμμένα εδώ.",
               "src": "machine",
@@ -16719,12 +16759,12 @@
         "es": {
           "file": "0e84debf9a77",
           "counts": {
-            "esri": 4,
+            "esri": 3,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 27,
+            "machine": 28,
             "stale": 0,
             "missing": 0
           },
@@ -16824,6 +16864,11 @@
               "src": "machine",
               "h": "14a7b2e1b2c8"
             },
+            "availableSection": {
+              "t": "Capas disponibles",
+              "src": "machine",
+              "h": "1eeb9c043d91"
+            },
             "availabilityHint": {
               "t": "Elija qué capas de mapa los usuarios pueden comparar. Las capas ocultas por la lista de capas del mapa permanecen ocultas aquí.",
               "src": "machine",
@@ -16869,12 +16914,12 @@
         "et": {
           "file": "277e284de906",
           "counts": {
-            "esri": 4,
+            "esri": 3,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 27,
+            "machine": 28,
             "stale": 0,
             "missing": 0
           },
@@ -16974,6 +17019,11 @@
               "src": "machine",
               "h": "14a7b2e1b2c8"
             },
+            "availableSection": {
+              "t": "Saadaolevad kihid",
+              "src": "machine",
+              "h": "1eeb9c043d91"
+            },
             "availabilityHint": {
               "t": "Valige, milliseid kaardikihte kasutajad saavad võrrelda. Kihid, mis on peidetud kaardi kihiloendi seadistustega, jäävad siia varju.",
               "src": "machine",
@@ -17017,14 +17067,14 @@
           }
         },
         "fi": {
-          "file": "865dd9472202",
+          "file": "68481a17f474",
           "counts": {
-            "esri": 4,
+            "esri": 3,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 27,
+            "machine": 28,
             "stale": 0,
             "missing": 0
           },
@@ -17124,6 +17174,11 @@
               "src": "machine",
               "h": "14a7b2e1b2c8"
             },
+            "availableSection": {
+              "t": "Saatavilla olevat kerrokset",
+              "src": "machine",
+              "h": "1eeb9c043d91"
+            },
             "availabilityHint": {
               "t": "Valitse mitkä karttatasot käyttäjät voivat vertailla. Kartan kerroslistan asetusten piilotetut tasot pysyvät piilossa täällä.",
               "src": "machine",
@@ -17169,12 +17224,12 @@
         "fr": {
           "file": "c0d5c1f8c8cf",
           "counts": {
-            "esri": 4,
+            "esri": 3,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 27,
+            "machine": 28,
             "stale": 0,
             "missing": 0
           },
@@ -17274,6 +17329,11 @@
               "src": "machine",
               "h": "14a7b2e1b2c8"
             },
+            "availableSection": {
+              "t": "Couches disponibles",
+              "src": "machine",
+              "h": "1eeb9c043d91"
+            },
             "availabilityHint": {
               "t": "Choisissez quelles couches de carte les utilisateurs peuvent comparer. Les calques cachés par les paramètres de la liste des calques restent cachés ici.",
               "src": "machine",
@@ -17319,12 +17379,12 @@
         "he": {
           "file": "61103fb0a065",
           "counts": {
-            "esri": 4,
+            "esri": 3,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 27,
+            "machine": 28,
             "stale": 0,
             "missing": 0
           },
@@ -17424,6 +17484,11 @@
               "src": "machine",
               "h": "14a7b2e1b2c8"
             },
+            "availableSection": {
+              "t": "שכבות זמינות",
+              "src": "machine",
+              "h": "1eeb9c043d91"
+            },
             "availabilityHint": {
               "t": "בחר אילו שכבות מפות משתמשים יכולים להשוות. שכבה מוסתרת על ידי הגדרות שכבת המפה נשאר חבוי כאן.",
               "src": "machine",
@@ -17469,12 +17534,12 @@
         "hr": {
           "file": "e9584f01cd4e",
           "counts": {
-            "esri": 4,
+            "esri": 3,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 27,
+            "machine": 28,
             "stale": 0,
             "missing": 0
           },
@@ -17574,6 +17639,11 @@
               "src": "machine",
               "h": "14a7b2e1b2c8"
             },
+            "availableSection": {
+              "t": "Dostupni slojevi",
+              "src": "machine",
+              "h": "1eeb9c043d91"
+            },
             "availabilityHint": {
               "t": "Odaberite koje slojeve mape korisnici mogu usporediti. Slojevi skriveni postavkama popisa mapa ostaju skriveni ovdje.",
               "src": "machine",
@@ -17617,14 +17687,14 @@
           }
         },
         "hu": {
-          "file": "f1664f859b90",
+          "file": "0ee6027dd3da",
           "counts": {
-            "esri": 4,
+            "esri": 3,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 27,
+            "machine": 28,
             "stale": 0,
             "missing": 0
           },
@@ -17724,6 +17794,11 @@
               "src": "machine",
               "h": "14a7b2e1b2c8"
             },
+            "availableSection": {
+              "t": "A rendelkezésre álló rétegek",
+              "src": "machine",
+              "h": "1eeb9c043d91"
+            },
             "availabilityHint": {
               "t": "Válassza ki, mely térkép rétegek felhasználók összehasonlítani. A térkép által rejtett rétegek listája beállítások itt maradnak elrejtve.",
               "src": "machine",
@@ -17767,14 +17842,14 @@
           }
         },
         "id": {
-          "file": "caafc80f3383",
+          "file": "00a42f6e81ad",
           "counts": {
-            "esri": 4,
+            "esri": 3,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 27,
+            "machine": 28,
             "stale": 0,
             "missing": 0
           },
@@ -17874,6 +17949,11 @@
               "src": "machine",
               "h": "14a7b2e1b2c8"
             },
+            "availableSection": {
+              "t": "Lapisan tersedia",
+              "src": "machine",
+              "h": "1eeb9c043d91"
+            },
             "availabilityHint": {
               "t": "Pilih lapis peta mana yang dapat dibandingkan dengan pengguna. Lapisan tersembunyi oleh peta layerlist pengaturan tetap tersembunyi di sini.",
               "src": "machine",
@@ -17917,14 +17997,14 @@
           }
         },
         "it": {
-          "file": "dfe420364755",
+          "file": "822ff953aadd",
           "counts": {
-            "esri": 3,
+            "esri": 2,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 27,
+            "machine": 28,
             "stale": 0,
             "missing": 0
           },
@@ -18024,6 +18104,11 @@
               "src": "machine",
               "h": "14a7b2e1b2c8"
             },
+            "availableSection": {
+              "t": "Strati disponibili",
+              "src": "machine",
+              "h": "1eeb9c043d91"
+            },
             "availabilityHint": {
               "t": "Scegli quale mappa gli utenti possono confrontare. I livelli nascosti dalle impostazioni della lista di strati della mappa rimangono nascosti qui.",
               "src": "machine",
@@ -18067,14 +18152,14 @@
           }
         },
         "ja": {
-          "file": "e5e5d5af4635",
+          "file": "abd563857997",
           "counts": {
-            "esri": 4,
+            "esri": 3,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 27,
+            "machine": 28,
             "stale": 0,
             "missing": 0
           },
@@ -18174,6 +18259,11 @@
               "src": "machine",
               "h": "14a7b2e1b2c8"
             },
+            "availableSection": {
+              "t": "利用可能なレイヤー",
+              "src": "machine",
+              "h": "1eeb9c043d91"
+            },
             "availabilityHint": {
               "t": "どのマップ層のユーザーが比較できるかを選択します。 地図レイヤーリストの設定で隠されているレイヤーはここに隠されています。",
               "src": "machine",
@@ -18217,14 +18307,14 @@
           }
         },
         "ko": {
-          "file": "d1dcafd0cad5",
+          "file": "85e04cb2dace",
           "counts": {
-            "esri": 4,
+            "esri": 3,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 27,
+            "machine": 28,
             "stale": 0,
             "missing": 0
           },
@@ -18324,6 +18414,11 @@
               "src": "machine",
               "h": "14a7b2e1b2c8"
             },
+            "availableSection": {
+              "t": "사용 가능한 층",
+              "src": "machine",
+              "h": "1eeb9c043d91"
+            },
             "availabilityHint": {
               "t": "어떤 맵 레이어를 선택하여 비교할 수 있습니다. 지도 레이어 목록 설정에 의해 숨겨지은 레이어 여기에 숨겨.",
               "src": "machine",
@@ -18367,14 +18462,14 @@
           }
         },
         "lt": {
-          "file": "7bc7fa5e31b7",
+          "file": "57eef599806a",
           "counts": {
-            "esri": 4,
+            "esri": 3,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 27,
+            "machine": 28,
             "stale": 0,
             "missing": 0
           },
@@ -18474,6 +18569,11 @@
               "src": "machine",
               "h": "14a7b2e1b2c8"
             },
+            "availableSection": {
+              "t": "Turimi sluoksniai",
+              "src": "machine",
+              "h": "1eeb9c043d91"
+            },
             "availabilityHint": {
               "t": "Pasirinkite, kuriuos žemėlapio sluoksnius vartotojai gali palyginti. Sklypai paslėptas žemėlapio layer-sąrašas nustatymus likti paslėptas čia.",
               "src": "machine",
@@ -18519,12 +18619,12 @@
         "lv": {
           "file": "e9f8ba48df6d",
           "counts": {
-            "esri": 4,
+            "esri": 3,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 27,
+            "machine": 28,
             "stale": 0,
             "missing": 0
           },
@@ -18624,6 +18724,11 @@
               "src": "machine",
               "h": "14a7b2e1b2c8"
             },
+            "availableSection": {
+              "t": "Pieejamie slāņi",
+              "src": "machine",
+              "h": "1eeb9c043d91"
+            },
             "availabilityHint": {
               "t": "Izvēlieties kurus kartes slāņus lietotāji var salīdzināt. Kartes slāņa saraksta uzstādījumos paslēptie slāņi paliek šeit.",
               "src": "machine",
@@ -18669,12 +18774,12 @@
         "no": {
           "file": "8432dfe37d38",
           "counts": {
-            "esri": 4,
+            "esri": 3,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 27,
+            "machine": 28,
             "stale": 0,
             "missing": 0
           },
@@ -18774,6 +18879,11 @@
               "src": "machine",
               "h": "14a7b2e1b2c8"
             },
+            "availableSection": {
+              "t": "Tilgjengelige lag",
+              "src": "machine",
+              "h": "1eeb9c043d91"
+            },
             "availabilityHint": {
               "t": "Velg hvilke kartlag brukere kan sammenligne. Lagene skjult av kartlag-liste innstillinger forblir skjult her.",
               "src": "machine",
@@ -18819,12 +18929,12 @@
         "nl": {
           "file": "d0c073adc33d",
           "counts": {
-            "esri": 3,
+            "esri": 2,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 27,
+            "machine": 28,
             "stale": 0,
             "missing": 0
           },
@@ -18924,6 +19034,11 @@
               "src": "machine",
               "h": "14a7b2e1b2c8"
             },
+            "availableSection": {
+              "t": "Beschikbare lagen",
+              "src": "machine",
+              "h": "1eeb9c043d91"
+            },
             "availabilityHint": {
               "t": "Kies welke kaartlagen gebruikers kunnen vergelijken. Lagen verborgen door de instellingen van de kaartlaaglijst blijven hier verborgen.",
               "src": "machine",
@@ -18969,12 +19084,12 @@
         "pl": {
           "file": "701994b24d69",
           "counts": {
-            "esri": 4,
+            "esri": 3,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 27,
+            "machine": 28,
             "stale": 0,
             "missing": 0
           },
@@ -19074,6 +19189,11 @@
               "src": "machine",
               "h": "14a7b2e1b2c8"
             },
+            "availableSection": {
+              "t": "Dostępne warstwy",
+              "src": "machine",
+              "h": "1eeb9c043d91"
+            },
             "availabilityHint": {
               "t": "Wybierz, które warstwy mapy użytkownicy mogą porównać. Warstwy ukryte przez ustawienia layer- list mapy pozostają tutaj ukryte.",
               "src": "machine",
@@ -19119,12 +19239,12 @@
         "pt-br": {
           "file": "45238e389823",
           "counts": {
-            "esri": 4,
+            "esri": 3,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 27,
+            "machine": 28,
             "stale": 0,
             "missing": 0
           },
@@ -19224,6 +19344,11 @@
               "src": "machine",
               "h": "14a7b2e1b2c8"
             },
+            "availableSection": {
+              "t": "Camadas disponíveis",
+              "src": "machine",
+              "h": "1eeb9c043d91"
+            },
             "availabilityHint": {
               "t": "Escolha quais camadas de mapa os usuários podem comparar. Camadas escondidas pelas configurações da lista de mapas ficam escondidas aqui.",
               "src": "machine",
@@ -19269,12 +19394,12 @@
         "pt-pt": {
           "file": "d5a0f78768db",
           "counts": {
-            "esri": 4,
+            "esri": 3,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 27,
+            "machine": 28,
             "stale": 0,
             "missing": 0
           },
@@ -19374,6 +19499,11 @@
               "src": "machine",
               "h": "14a7b2e1b2c8"
             },
+            "availableSection": {
+              "t": "Camadas disponíveis",
+              "src": "machine",
+              "h": "1eeb9c043d91"
+            },
             "availabilityHint": {
               "t": "Escolha quais camadas de mapa os usuários podem comparar. Camadas escondidas pelas configurações da lista de camadas do mapa permanecem escondidas aqui.",
               "src": "machine",
@@ -19417,14 +19547,14 @@
           }
         },
         "ro": {
-          "file": "229fe28f78d6",
+          "file": "e4ea830089f1",
           "counts": {
-            "esri": 4,
+            "esri": 3,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 27,
+            "machine": 28,
             "stale": 0,
             "missing": 0
           },
@@ -19524,6 +19654,11 @@
               "src": "machine",
               "h": "14a7b2e1b2c8"
             },
+            "availableSection": {
+              "t": "Straturi disponibile",
+              "src": "machine",
+              "h": "1eeb9c043d91"
+            },
             "availabilityHint": {
               "t": "Alegeți care hartă straturi utilizatorii pot compara. Straturile ascunse de setările de pe hartă rămân ascunse aici.",
               "src": "machine",
@@ -19569,12 +19704,12 @@
         "ru": {
           "file": "3f4d89cf4049",
           "counts": {
-            "esri": 4,
+            "esri": 3,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 27,
+            "machine": 28,
             "stale": 0,
             "missing": 0
           },
@@ -19674,6 +19809,11 @@
               "src": "machine",
               "h": "14a7b2e1b2c8"
             },
+            "availableSection": {
+              "t": "Доступные слои",
+              "src": "machine",
+              "h": "1eeb9c043d91"
+            },
             "availabilityHint": {
               "t": "Выберите, какие слои карты пользователи могут сравнить. Слои, скрытые настройками списка слоев карты, остаются скрытыми здесь.",
               "src": "machine",
@@ -19719,12 +19859,12 @@
         "sk": {
           "file": "c9ed1c76590d",
           "counts": {
-            "esri": 4,
+            "esri": 3,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 27,
+            "machine": 28,
             "stale": 0,
             "missing": 0
           },
@@ -19824,6 +19964,11 @@
               "src": "machine",
               "h": "14a7b2e1b2c8"
             },
+            "availableSection": {
+              "t": "Dostupné vrstvy",
+              "src": "machine",
+              "h": "1eeb9c043d91"
+            },
             "availabilityHint": {
               "t": "Vyberte, ktoré mapové vrstvy môžu používatelia porovnať. Vrstvy skryté nastaveniami mapového zoznamu zostávajú skryté tu.",
               "src": "machine",
@@ -19867,14 +20012,14 @@
           }
         },
         "sl": {
-          "file": "0fd1ef922db2",
+          "file": "df389ed88cce",
           "counts": {
-            "esri": 4,
+            "esri": 3,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 27,
+            "machine": 28,
             "stale": 0,
             "missing": 0
           },
@@ -19974,6 +20119,11 @@
               "src": "machine",
               "h": "14a7b2e1b2c8"
             },
+            "availableSection": {
+              "t": "Razpoložljive plasti",
+              "src": "machine",
+              "h": "1eeb9c043d91"
+            },
             "availabilityHint": {
               "t": "Izberite, katere plasti zemljevida lahko primerjate. Plasti, skrite z nastavitvami seznama plasti zemljevida, ostanejo skrite tukaj.",
               "src": "machine",
@@ -20019,12 +20169,12 @@
         "sr": {
           "file": "def2957f4dc7",
           "counts": {
-            "esri": 4,
+            "esri": 3,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 27,
+            "machine": 28,
             "stale": 0,
             "missing": 0
           },
@@ -20124,6 +20274,11 @@
               "src": "machine",
               "h": "14a7b2e1b2c8"
             },
+            "availableSection": {
+              "t": "Dostupni slojevi",
+              "src": "machine",
+              "h": "1eeb9c043d91"
+            },
             "availabilityHint": {
               "t": "Odaberite koje slojeve mapa korisnici mogu da porede. Slojevi skriveni po postavkama liste mapa ostaju skriveni ovde.",
               "src": "machine",
@@ -20169,12 +20324,12 @@
         "sv": {
           "file": "8c20fe982b42",
           "counts": {
-            "esri": 4,
+            "esri": 3,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 27,
+            "machine": 28,
             "stale": 0,
             "missing": 0
           },
@@ -20274,6 +20429,11 @@
               "src": "machine",
               "h": "14a7b2e1b2c8"
             },
+            "availableSection": {
+              "t": "Tillgängliga lager",
+              "src": "machine",
+              "h": "1eeb9c043d91"
+            },
             "availabilityHint": {
               "t": "Välj vilka kartlager användare kan jämföra. Layers dolda av map lager-list inställningarna förbli dolda här.",
               "src": "machine",
@@ -20317,14 +20477,14 @@
           }
         },
         "th": {
-          "file": "4e1dc956894b",
+          "file": "1867f0bda4ed",
           "counts": {
-            "esri": 4,
+            "esri": 3,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 27,
+            "machine": 28,
             "stale": 0,
             "missing": 0
           },
@@ -20424,6 +20584,11 @@
               "src": "machine",
               "h": "14a7b2e1b2c8"
             },
+            "availableSection": {
+              "t": "เลเยอร์",
+              "src": "machine",
+              "h": "1eeb9c043d91"
+            },
             "availabilityHint": {
               "t": "เลือกว่าจะให้ผู้ใช้บนชั้นของแผนที่สามารถเปรียบเทียบได้ เลเยอร์ที่ถูกซ่อนโดยชุดชั้นในแผนที่",
               "src": "machine",
@@ -20467,14 +20632,14 @@
           }
         },
         "tr": {
-          "file": "409acada5376",
+          "file": "48bae076be8b",
           "counts": {
-            "esri": 4,
+            "esri": 3,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 27,
+            "machine": 28,
             "stale": 0,
             "missing": 0
           },
@@ -20574,6 +20739,11 @@
               "src": "machine",
               "h": "14a7b2e1b2c8"
             },
+            "availableSection": {
+              "t": "Mevcut katmanlar",
+              "src": "machine",
+              "h": "1eeb9c043d91"
+            },
             "availabilityHint": {
               "t": "Hangi harita katmanı kullanıcılarının karşılaştırılabileceğini seçin. Harita katmanı liste ayarları tarafından gizlenmiş katmanlar burada saklı kalıyor.",
               "src": "machine",
@@ -20617,14 +20787,14 @@
           }
         },
         "zh-cn": {
-          "file": "a62156a3b7dd",
+          "file": "a9323d7f8a2b",
           "counts": {
-            "esri": 4,
+            "esri": 3,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 27,
+            "machine": 28,
             "stale": 0,
             "missing": 0
           },
@@ -20724,6 +20894,11 @@
               "src": "machine",
               "h": "14a7b2e1b2c8"
             },
+            "availableSection": {
+              "t": "可用层",
+              "src": "machine",
+              "h": "1eeb9c043d91"
+            },
             "availabilityHint": {
               "t": "选择哪个地图层用户可以比较 。 地图层列表设置所隐藏的图层在这里继续隐藏 。",
               "src": "machine",
@@ -20769,12 +20944,12 @@
         "uk": {
           "file": "9d45138a3fbb",
           "counts": {
-            "esri": 4,
+            "esri": 3,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 27,
+            "machine": 28,
             "stale": 0,
             "missing": 0
           },
@@ -20874,6 +21049,11 @@
               "src": "machine",
               "h": "14a7b2e1b2c8"
             },
+            "availableSection": {
+              "t": "Доступні шари",
+              "src": "machine",
+              "h": "1eeb9c043d91"
+            },
             "availabilityHint": {
               "t": "Виберіть, які можна порівняти шари карт. Шари, приховані налаштуваннями шар-листа, залишаються прихованими тут.",
               "src": "machine",
@@ -20917,14 +21097,14 @@
           }
         },
         "vi": {
-          "file": "20ce507b9c0b",
+          "file": "1be429250328",
           "counts": {
-            "esri": 4,
+            "esri": 3,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 27,
+            "machine": 28,
             "stale": 0,
             "missing": 0
           },
@@ -21024,6 +21204,11 @@
               "src": "machine",
               "h": "14a7b2e1b2c8"
             },
+            "availableSection": {
+              "t": "Lớp sẵn sàng",
+              "src": "machine",
+              "h": "1eeb9c043d91"
+            },
             "availabilityHint": {
               "t": "Chọn những lớp mà người dùng có thể so sánh. Các lớp bị ẩn bởi thiết lập danh sách lớp ở đây.",
               "src": "machine",
@@ -21067,14 +21252,14 @@
           }
         },
         "zh-hk": {
-          "file": "e50b6dba1388",
+          "file": "1a2916b7397e",
           "counts": {
-            "esri": 4,
+            "esri": 3,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 27,
+            "machine": 28,
             "stale": 0,
             "missing": 0
           },
@@ -21173,6 +21358,11 @@
               "t": "將標籤留為空以使用左 / 右 或 上 / 下 。",
               "src": "machine",
               "h": "14a7b2e1b2c8"
+            },
+            "availableSection": {
+              "t": "可用的層次",
+              "src": "machine",
+              "h": "1eeb9c043d91"
             },
             "availabilityHint": {
               "t": "選擇可以比較的地圖層 。 地圖層列表設定所隱藏的層次要在這裡隱藏 。",
@@ -21217,14 +21407,14 @@
           }
         },
         "zh-tw": {
-          "file": "e50b6dba1388",
+          "file": "1a2916b7397e",
           "counts": {
-            "esri": 4,
+            "esri": 3,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 27,
+            "machine": 28,
             "stale": 0,
             "missing": 0
           },
@@ -21323,6 +21513,11 @@
               "t": "將標籤留為空以使用左 / 右 或 上 / 下 。",
               "src": "machine",
               "h": "14a7b2e1b2c8"
+            },
+            "availableSection": {
+              "t": "可用的層次",
+              "src": "machine",
+              "h": "1eeb9c043d91"
             },
             "availabilityHint": {
               "t": "選擇可以比較的地圖層 。 地圖層列表設定所隱藏的層次要在這裡隱藏 。",

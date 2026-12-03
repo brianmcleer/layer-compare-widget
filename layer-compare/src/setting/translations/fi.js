@@ -25,7 +25,7 @@ System.register([], function (e) {
         startLabel: "Ensimmäisen puolen etiketti (valinnainen)",
         endLabel: "Toisen puolen etiketti (valinnainen)",
         labelsHint: "Jätä etiketit tyhjäksi käyttääksesi Vasenta / Oikeaa tai yläreunaa / Alareunaa kerroslistassa automaattisesti.",
-        availableSection: "Käytettävissä olevat karttatasot",
+        availableSection: "Saatavilla olevat kerrokset",
         availabilityHint: "Valitse mitkä karttatasot käyttäjät voivat vertailla. Kartan kerroslistan asetusten piilotetut tasot pysyvät piilossa täällä.",
         defaultSection: "Oletusvalinnat (valinnainen)",
         defaultsHint: "Valitse kaikki lähtötasot kummallekin sivulle. Vertailu pysyy poissa kunnes käyttäjä valitsee Aloita vertailu.",

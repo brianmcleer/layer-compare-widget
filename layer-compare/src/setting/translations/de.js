@@ -25,7 +25,7 @@ System.register([], function (e) {
         startLabel: "Erstes Seitenetikett (fakultativ)",
         endLabel: "Zweitseitige Kennzeichnung (fakultativ)",
         labelsHint: "Lassen Sie Etiketten leer, um Links / Rechts oder Oben / Unten in der Layerliste automatisch zu verwenden.",
-        availableSection: "Verfügbare Layer",
+        availableSection: "Verfügbare Schichten",
         availabilityHint: "Wählen Sie aus, welche Kartenebenen Benutzer vergleichen können. Layers, die durch die Karten-Layerlisten-Einstellungen verborgen sind, bleiben hier verborgen.",
         defaultSection: "Standardauswahl (fakultativ)",
         defaultsHint: "Wählen Sie beliebige Startschichten für jede Seite. Der Vergleich bleibt ausgeschaltet, bis der Benutzer den Vergleich Start auswählt.",

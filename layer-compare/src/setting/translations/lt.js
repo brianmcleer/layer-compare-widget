@@ -25,7 +25,7 @@ System.register([], function (e) {
         startLabel: "Pirmoji šoninė etiketė (neprivaloma)",
         endLabel: "Antroji šoninė etiketė (neprivaloma)",
         labelsHint: "Palikite etiketes tuščias naudoti Kairėje / dešinėje arba viršutinėje / apatinėje sluoksnių sąraše automatiškai.",
-        availableSection: "Galimi sluoksniai",
+        availableSection: "Turimi sluoksniai",
         availabilityHint: "Pasirinkite, kuriuos žemėlapio sluoksnius vartotojai gali palyginti. Sklypai paslėptas žemėlapio layer-sąrašas nustatymus likti paslėptas čia.",
         defaultSection: "Numatytieji pasirinkimai (pasirinktinai)",
         defaultsHint: "Pasirinkite visus pradinius sluoksnius kiekvienai pusei. Palyginimas vyksta tol, kol vartotojas pasirenka pradėti palyginimą.",

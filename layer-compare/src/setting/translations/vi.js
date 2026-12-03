@@ -25,7 +25,7 @@ System.register([], function (e) {
         startLabel: "Nhãn bên đầu (tùy chọn)",
         endLabel: "Nhãn bên thứ hai (tùy chọn)",
         labelsHint: "Để nhãn trống trong danh sách lớp.",
-        availableSection: "Lớp khả dụng",
+        availableSection: "Lớp sẵn sàng",
         availabilityHint: "Chọn những lớp mà người dùng có thể so sánh. Các lớp bị ẩn bởi thiết lập danh sách lớp ở đây.",
         defaultSection: "Các phần chọn mặc định (tùy chọn)",
         defaultsHint: "Chọn bất kỳ lớp khởi động cho mỗi mặt. So sánh sẽ dừng lại cho đến khi người dùng chọn bắt đầu so sánh.",

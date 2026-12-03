@@ -25,7 +25,7 @@ System.register([], function (e) {
         startLabel: "Prima etichetă laterală (opțional)",
         endLabel: "A doua etichetă laterală (opțional)",
         labelsHint: "Lăsați etichetele goale pentru a utiliza stânga / dreapta sau sus / jos în lista de straturi automat.",
-        availableSection: "Straturi tematice disponibile",
+        availableSection: "Straturi disponibile",
         availabilityHint: "Alegeți care hartă straturi utilizatorii pot compara. Straturile ascunse de setările de pe hartă rămân ascunse aici.",
         defaultSection: "Selecții implicite (opțional)",
         defaultsHint: "Alegeți orice straturi de pornire pentru fiecare parte. Comparaţia rămâne închisă până când utilizatorul selectează comparaţia Start.",

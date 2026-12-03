@@ -3,7 +3,7 @@
   "label": "Layer Compare",
   "type": "widget",
   "version": "1.0.2",
-  "exbVersion": "1.21.0",
+  "exbVersion": "1.22.0",
   "dependency": [
     "jimu-arcgis"
   ],

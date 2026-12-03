@@ -20,7 +20,7 @@ System.register([], function (e) {
         direction: "Confrontare la direzione",
         dividerPosition: "Posizione divisoria",
         sliderLabel: "Regolare la posizione del divisore: {position} percentuale",
-        layers: "Layer",
+        layers: "Livelli",
         layerSelections: "Scegliere strati per ogni lato di confronto",
         sideLayer: "{layer}: mostra {side}",
         includeLayer: "Includere {layer} in Layer Confronta",

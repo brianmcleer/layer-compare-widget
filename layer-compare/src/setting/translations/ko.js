@@ -25,7 +25,7 @@ System.register([], function (e) {
         startLabel: "(선택) 첫번째 옆 상표",
         endLabel: "(선택) 두번째 옆 상표",
         labelsHint: "라벨을 왼쪽 / 오른쪽 또는 상단 / 하단 레이어 목록에서 자동으로 사용하십시오.",
-        availableSection: "사용 가능한 레이어",
+        availableSection: "사용 가능한 층",
         availabilityHint: "어떤 맵 레이어를 선택하여 비교할 수 있습니다. 지도 레이어 목록 설정에 의해 숨겨지은 레이어 여기에 숨겨.",
         defaultSection: "기본 선택 (선택 사항)",
         defaultsHint: "각 측을 위한 어떤 시작 층든지 선택하십시오. 비교는 사용자가 시작 비교를 선택할 때까지 유지.",

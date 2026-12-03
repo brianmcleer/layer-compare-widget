@@ -25,7 +25,7 @@ System.register([], function (e) {
         startLabel: "第一邊標籤( 可選擇的 )",
         endLabel: "第二邊標籤( 可選擇的)",
         labelsHint: "將標籤留為空以使用左 / 右 或 上 / 下 。",
-        availableSection: "可用圖層",
+        availableSection: "可用的層次",
         availabilityHint: "選擇可以比較的地圖層 。 地圖層列表設定所隱藏的層次要在這裡隱藏 。",
         defaultSection: "預設選擇區( 可選擇的)",
         defaultsHint: "選擇每邊的任何起始層 。 在使用者選擇開始比對之前不要做比對 。",

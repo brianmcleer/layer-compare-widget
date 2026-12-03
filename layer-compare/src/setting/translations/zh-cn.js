@@ -25,7 +25,7 @@ System.register([], function (e) {
         startLabel: "第一个侧标签( 可选)",
         endLabel: "第二边标签( 可选)",
         labelsHint: "在图层列表中将标签空留为使用左/右或上/下自动使用.",
-        availableSection: "可用图层",
+        availableSection: "可用层",
         availabilityHint: "选择哪个地图层用户可以比较 。 地图层列表设置所隐藏的图层在这里继续隐藏 。",
         defaultSection: "默认选择( 可选)",
         defaultsHint: "为每一边选择任何起始层。 在用户选择 Start 比较之前, 比较不开放 。",

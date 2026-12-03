@@ -25,7 +25,7 @@ System.register([], function (e) {
         startLabel: "Label sisi pertama (opsional)",
         endLabel: "Label sisi kedua (opsional)",
         labelsHint: "Biarkan label kosong untuk menggunakan Kiri / Kanan atau Atas / Bottom dalam daftar lapis secara otomatis.",
-        availableSection: "Layer yang tersedia",
+        availableSection: "Lapisan tersedia",
         availabilityHint: "Pilih lapis peta mana yang dapat dibandingkan dengan pengguna. Lapisan tersembunyi oleh peta layerlist pengaturan tetap tersembunyi di sini.",
         defaultSection: "Pilihan baku (opsional)",
         defaultsHint: "Pilih lapisan awal untuk setiap sisi. Perbandingan tetap off sampai pengguna memilih perbandingan Mulai.",

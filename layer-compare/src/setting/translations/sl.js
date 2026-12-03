@@ -25,7 +25,7 @@ System.register([], function (e) {
         startLabel: "Prva stranska oznaka (neobvezno)",
         endLabel: "Druga stranska oznaka (neobvezno)",
         labelsHint: "Pustite oznake prazne, da samodejno uporabite levo / desno ali zgornjo / spodnjo stran seznama slojev.",
-        availableSection: "Razpoložljivi sloji",
+        availableSection: "Razpoložljive plasti",
         availabilityHint: "Izberite, katere plasti zemljevida lahko primerjate. Plasti, skrite z nastavitvami seznama plasti zemljevida, ostanejo skrite tukaj.",
         defaultSection: "Privzete izbire (neobvezno)",
         defaultsHint: "Izberite vse začetne plasti za vsako stran. Primerjava se nadaljuje, dokler uporabnik ne izbere začetne primerjave.",

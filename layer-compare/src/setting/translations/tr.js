@@ -25,7 +25,7 @@ System.register([], function (e) {
         startLabel: "İlk yan etiket (isteğenim)",
         endLabel: "İkinci yan etiket (isteğenim)",
         labelsHint: "Doğrudan / Doğru veya Top / Altı katman listesinde otomatik olarak kullanmak için etiket bırakın.",
-        availableSection: "Kullanılabilir katmanlar",
+        availableSection: "Mevcut katmanlar",
         availabilityHint: "Hangi harita katmanı kullanıcılarının karşılaştırılabileceğini seçin. Harita katmanı liste ayarları tarafından gizlenmiş katmanlar burada saklı kalıyor.",
         defaultSection: "Varsayılan seçimler (isteğenim)",
         defaultsHint: "Her taraf için herhangi bir başlangıç katmanı seçin. Karşılaştırma kullanıcı başlangıç karşılaştırmasına kadar kapalı kalır.",

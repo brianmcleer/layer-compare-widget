@@ -15,7 +15,7 @@ Compare any supported operational layers in a connected 2D map. Choose layers fo
 
 ## Requirements
 
-ArcGIS Experience Builder Developer Edition **1.21**, a Map widget connected to a **2D map**, and access to the layers selected for comparison. This release targets Maps SDK 5.1 and the shared `arcgis-map-components` bundle supplied by Experience Builder. Earlier Experience Builder versions are not verified.
+ArcGIS Experience Builder Developer Edition **1.22**, a Map widget connected to a **2D map**, and access to the layers selected for comparison. This release targets Maps SDK 5.2 and the shared `arcgis-map-components` bundle supplied by Experience Builder. Earlier Experience Builder versions are not verified.
 
 Experience Builder supplies React, Jimu UI, Calcite, and the Maps SDK. This widget declares no additional runtime dependencies.
 

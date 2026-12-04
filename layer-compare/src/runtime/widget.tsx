@@ -99,7 +99,12 @@ export default function Widget (props: Props): React.ReactElement {
 
   useEffect(() => {
     if (!jimuMapView?.view || scene) return
-    const current = new CompareSession(jimuMapView.view, props.id, { copyLayer: createLayerCopier(), createSwipe }, setPosition)
+    // EB 1.22 maps are arcgis-map components; the divider attaches there instead of view.ui.
+    const mapComponent = (jimuMapView as any).mapComponent
+    const current = new CompareSession(jimuMapView.view, props.id, {
+      copyLayer: createLayerCopier(),
+      createSwipe: (view, onMove, start, end, options) => createSwipe(view, onMove, start, end, options, mapComponent)
+    }, setPosition)
     session.current = current
     return () => { current.dispose(); if (session.current === current) session.current = null }
   }, [jimuMapView, props.id, scene])

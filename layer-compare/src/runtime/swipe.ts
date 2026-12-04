@@ -34,12 +34,24 @@ function passMapEvents (element: any): void {
   }
 }
 
+/** The Experience Builder map component (arcgis-map) for this view, when there is one. */
+export function mapHostFor (view: any, mapComponent?: any): any {
+  if (!mapComponent || typeof mapComponent.appendChild !== 'function') return null
+  return !mapComponent.view || mapComponent.view === view ? mapComponent : null
+}
+
+/**
+ * Maps SDK 5.x deprecates the view UI (view.ui.add/remove) and 6.0 removes it. When the map
+ * is an arcgis-map component, the divider goes in its default slot with referenceElement set
+ * to that component. view.ui is only the fallback for a map without a component.
+ */
 export async function createSwipe (
-  view: any, onMove: (position: number) => void, start: any[], end: any[], initial: SwipeOptions
+  view: any, onMove: (position: number) => void, start: any[], end: any[], initial: SwipeOptions, mapComponent?: any
 ): Promise<SwipeHandle> {
   await withTimeout(customElements.whenDefined('arcgis-swipe'), 15000)
   const element: any = document.createElement('arcgis-swipe')
   element.autoDestroyDisabled = true
+  const host = mapHostFor(view, mapComponent)
   let removed = false
 
   const setLayers = (leading: any[], trailing: any[]): void => {
@@ -65,8 +77,10 @@ export async function createSwipe (
     element.removeEventListener('arcgisSwipeChange', onInput)
     element.removeEventListener('arcgisReady', onReady)
     try { setLayers([], []) } catch {}
-    try { element.view = null } catch {}
-    try { view.ui.remove(element) } catch {}
+    if (!host) {
+      try { element.view = null } catch {}
+      try { view.ui?.remove(element) } catch {}
+    }
     try { element.remove() } catch {}
     try { Promise.resolve(element.destroy?.()).catch(() => {}) } catch {}
   }
@@ -77,8 +91,13 @@ export async function createSwipe (
     setLayers(start, end)
     setOptions(initial)
     passMapEvents(element)
-    element.view = view
-    view.ui.add(element, 'manual')
+    if (host) {
+      element.referenceElement = host
+      host.appendChild(element)
+    } else {
+      element.view = view
+      view.ui.add(element, 'manual')
+    }
     passMapEvents(element)
     if (typeof element.componentOnReady === 'function') await withTimeout(element.componentOnReady(), 15000)
     passMapEvents(element)

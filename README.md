@@ -2,7 +2,7 @@
 
 [![License](https://img.shields.io/github/license/brianmcleer/layer-compare-widget)](LICENSE) [![Release](https://img.shields.io/github/v/release/brianmcleer/layer-compare-widget?display_name=tag)](https://github.com/brianmcleer/layer-compare-widget/releases) [![Issues](https://img.shields.io/github/issues/brianmcleer/layer-compare-widget)](https://github.com/brianmcleer/layer-compare-widget/issues)
 
-Repository for the Layer Compare custom widget for ArcGIS Experience Builder Developer Edition 1.21 (React 19, Maps SDK 5.1).
+Repository for the Layer Compare custom widget for ArcGIS Experience Builder Developer Edition 1.22 (React 19, Maps SDK 5.2).
 
 Layer Compare puts a divider on the map and lets you pick which layers show on each side. Check layers under Left and Right (or Top and Bottom), select Start comparison, and drag the divider. Groups expand, map image services split into their sublayers, and the same service can show different sublayers on each side. Nothing is hard coded: the layer list comes from whatever map the widget is connected to. For the full feature list and install steps, see the widget README in the `layer-compare` subfolder.
 

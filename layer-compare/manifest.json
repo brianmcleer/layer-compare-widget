@@ -2,7 +2,7 @@
   "name": "layer-compare",
   "label": "Layer Compare",
   "type": "widget",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "exbVersion": "1.22.0",
   "dependency": [
     "jimu-arcgis"

@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.0.3 (2026-12-04)
+
+### Changed
+
+- Targets Experience Builder 1.22 (Maps SDK 5.2). `exbVersion` is 1.22.0.
+- Interface and settings text translated into the 39 Experience Builder languages listed in `manifest.json`.
+- README and maintainer handover name Experience Builder 1.22 and Maps SDK 5.2.
+- The map divider is placed in the Experience Builder map component (`arcgis-map`) with `referenceElement`, instead of the view UI that Maps SDK 5.x deprecates and 6.0 removes. `view.ui` is kept only for a map without a component. New `tests/swipe.test.cjs` covers both paths.
+- Added `docs/esri-guidance.md`: Esri's Maps SDK, authentication and accessibility guidance checked against the widget.
+
 ## 1.0.2 (2026-10-07)
 
 ### Changed

@@ -1,6 +1,6 @@
 {
   "name": "layer-compare",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "ArcGIS Experience Builder widget for comparing independent map layer selections with a draggable map divider and an accessible slider.",
   "author": "Brian McLeer",
   "license": "Apache-2.0",
